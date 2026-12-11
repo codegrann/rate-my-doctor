@@ -12,4 +12,4 @@ Open a new terminal:
   - `npm install`
   - `npm run dev`
   - This will start the server
-Follow [localhost:2173](http://localhost:5173/) to open in your browser.
+Follow [localhost:5173](http://localhost:5173/) to open in your browser.
